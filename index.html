@@ -1,85 +1,146 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Forma Scenes | Compose with Intent</title>
-    <meta name="description" content="Introducing Forma Scenes. A spatial canvas for AI generation. Layer, light, and iterate with absolute precision.">
-    <link rel="stylesheet" href="styles.css">
-    
-    <!-- Typography -->
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Forma | AI Agents for Creative Composition</title>
+    <!-- Google Fonts: Inter styling referencing Luma -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-</head>
-<body>
-    <header class="site-header fade-in is-visible">
-        <div class="logo">Forma</div>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+  </head>
+  <body>
+
+    <!-- Luma Style Nav -->
+    <nav class="luma-nav">
+      <div class="nav-left">
+        <a href="#" class="logo">Forma</a>
+      </div>
+      <div class="nav-right">
+        <a href="#">Product</a>
+        <a href="#">Pricing</a>
+        <a href="#">Enterprise</a>
+        <a href="#">News</a>
+        <a href="#">Join us</a>
+        <a href="#" class="nav-login">Sign In</a>
+      </div>
+    </nav>
+
+    <!-- Edge-to-Edge Hero -->
+    <header class="luma-hero">
+      <div class="hero-media">
+        <!-- Luma fluid video background -->
+        <video src="/public/videos/hero.mp4" autoplay loop muted playsinline></video>
+      </div>
+      
+      <div class="hero-content reveal-up">
+        <h1 class="hero-title">Your creative team<br>becomes prolific<br>with Forma Agents.</h1>
+        <p class="hero-subtitle">Foundations for a new era of composition and visual expression.</p>
+      </div>
+
+      <div class="hero-bottom reveal-up">
+        <p>Direct creative work from concept to delivery with agents that generate, transform, and coordinate media.</p>
+        <a href="#" class="inline-link">Learn more &rarr;</a>
+        <a href="#" class="btn-luma-primary">Try Forma Scenes</a>
+      </div>
     </header>
 
-    <main>
-        <section class="hero slide-up">
-            <h1 class="headline">Compose with intent.</h1>
-            <p class="sub-headline">Introducing Scenes. A spatial canvas for AI generation. Layer, light, and iterate with absolute precision.</p>
-            <div class="video-container">
-                <video src="video.mp4" autoplay loop muted playsinline style="width: 100%; border-radius: 12px; border: 1px solid #333;"></video>
-            </div>
-        </section>
+    <main class="luma-main">
+      
+      <!-- Mission Section -->
+      <section class="mission-section reveal-up">
+        <h2 class="mission-text">
+          We are focused on foundational research and systems engineering to build multimodal compositional intelligence.
+        </h2>
+      </section>
 
-        <section class="philosophy slide-up">
-            <h2 class="oversized-type">Beyond the single prompt.</h2>
-            <p class="philosophy-body">Stop rolling the dice on flat images. Forma Scenes brings structural logic to generative AI, allowing you to treat generated elements as isolated, high-fidelity assets within a unified motion system.</p>
-        </section>
+      <!-- Giant Glass Card (UNI-1 equivalent) -->
+      <section class="mega-card-section reveal-up">
+        <div class="glass-card mega-card">
+          <div class="card-tag">SCENES-1</div>
+          <h2 class="card-title">Scenes-1, Forma’s first unified compositing model, is our next step on the path towards absolute creative control.</h2>
+          <div class="card-footer">
+            <a href="#" class="btn-luma-secondary">Learn more</a>
+            <img src="/public/images/forma_element_1.png" alt="Metallic Shape" class="card-inline-img" />
+          </div>
+        </div>
+      </section>
 
-        <section class="capabilities-grid">
-            <div class="card slide-up" style="--delay: 0.1s">
-                <div class="card-icon">
-                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                        <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
-                        <polyline points="2 17 12 22 22 17"></polyline>
-                        <polyline points="2 12 12 17 22 12"></polyline>
-                    </svg>
-                </div>
-                <h3>Spatial Isolation</h3>
-                <p>Separate your subject, environment, and atmosphere into discrete layers. Total control over every dimension.</p>
-            </div>
-            
-            <div class="card slide-up" style="--delay: 0.2s">
-                <div class="card-icon">
-                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                        <circle cx="12" cy="12" r="5"></circle>
-                        <line x1="12" y1="1" x2="12" y2="3"></line>
-                        <line x1="12" y1="21" x2="12" y2="23"></line>
-                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
-                        <line x1="18.36" y1="19.36" x2="19.78" y2="19.78"></line>
-                        <line x1="1" y1="12" x2="3" y2="12"></line>
-                        <line x1="21" y1="12" x2="23" y2="12"></line>
-                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
-                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
-                    </svg>
-                </div>
-                <h3>Dynamic Relighting</h3>
-                <p>Adjust lighting direction and depth per element. When the subject moves, the environment reacts in real-time.</p>
-            </div>
-            
-            <div class="card slide-up" style="--delay: 0.3s">
-                <div class="card-icon">
-                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                        <path d="M21 2v6h-6"></path>
-                        <path d="M21 13a9 9 0 1 1-3-7.7L21 8"></path>
-                    </svg>
-                </div>
-                <h3>Non-destructive Iteration</h3>
-                <p>Refine a single layer without rerendering the entire canvas. A scalable workflow built for professional design.</p>
-            </div>
-        </section>
+      <!-- 2-Column Product Cards (Ray3 equivalent) -->
+      <section class="product-grid reveal-up">
+        <div class="glass-card product-card">
+          <div class="card-media">
+            <img src="/public/images/forma_bg.png" alt="Environment" />
+          </div>
+          <div class="card-content">
+            <p class="card-desc">A new generation of lighting models capable of producing fast, coherent physical lighting across mixed AI layers.</p>
+            <a href="#" class="inline-link">Discover Lumina &rarr;</a>
+          </div>
+        </div>
+        
+        <div class="glass-card product-card">
+          <div class="card-media">
+            <img src="/public/images/forma_element_2.png" alt="Glass Shape" />
+          </div>
+          <div class="card-content">
+            <p class="card-desc">World’s first reasoning depth model. Place objects in 3D space with absolute perceptual accuracy.</p>
+            <a href="#" class="inline-link">Discover Depth.X &rarr;</a>
+          </div>
+        </div>
+      </section>
 
-        <section class="cta slide-up">
-            <h2>Enter the Scene.</h2>
-            <button class="primary-btn">INITIALIZE RENDER</button>
-        </section>
+      <!-- News / Updates Section -->
+      <section class="news-section reveal-up">
+        <div class="news-header">
+          <p>Stay up to date with the latest from Forma — company updates, model releases, and stories from across the industry.</p>
+          <a href="#" class="inline-link">All news &rarr;</a>
+        </div>
+
+        <div class="news-feed">
+          <a href="#" class="news-item">
+            <h3 class="news-title">Pushing the Limit of Inference-Time Compositing with Scene Matching</h3>
+            <span class="news-arrow">&rarr;</span>
+          </a>
+          <a href="#" class="news-item">
+            <h3 class="news-title">Scenes-1 Evaluation Report – State-of-the-Art Performance for Designers</h3>
+            <span class="news-arrow">&rarr;</span>
+          </a>
+          <a href="#" class="news-item">
+            <h3 class="news-title">Serviceplan Group Deploys Forma Across Global Operations</h3>
+            <span class="news-arrow">&rarr;</span>
+          </a>
+        </div>
+      </section>
+      
     </main>
 
-    <script src="script.js"></script>
-</body>
+    <footer class="luma-footer">
+      <h2 class="footer-slogan">Everything we can imagine should be real.</h2>
+      
+      <div class="footer-links">
+        <div class="link-column">
+          <a href="#" class="footer-heading">Careers</a>
+          <p class="footer-text">We're a lean, high-achieving team building the future of creative intelligence. If you share our vision, we'd love to talk.</p>
+        </div>
+        <div class="link-column">
+          <a href="#" class="footer-heading">Learning Center</a>
+          <p class="footer-text">Explore what you can create with Forma. Discover workflows and best practices with an intelligent agent.</p>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <a href="#" class="logo">Forma</a>
+        <div class="footer-nav">
+          <a href="#">Product</a>
+          <a href="#">Pricing</a>
+          <a href="#">Enterprise</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Privacy Policy</a>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="./main.js"></script>
+  </body>
 </html>
